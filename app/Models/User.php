@@ -14,7 +14,7 @@ use Illuminate\Notifications\Notifiable;
 
 #[Fillable(['name', 'email', 'password'])]
 #[Hidden(['password', 'remember_token'])]
-class User extends Authenticatable
+class User extends Authenticatable implements FilamentUser
 {
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
@@ -25,7 +25,7 @@ class User extends Authenticatable
      * @return array<string, string>
      */
      public function canAccessPanel(Panel $panel): bool
-    {   
+    {
         // return str_ends_with($this->email, '@democube.id');
         return true;
     }
