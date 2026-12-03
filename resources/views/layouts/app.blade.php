@@ -131,7 +131,7 @@
 
     <footer class="flex flex-col items-center bg-dark px-2 md:px-0 py-8">
     <div x-data="{hovered: false}" class="fixed bottom-4 right-7 md:right-8 z-30">
-        <a href="https://wa.me/6285776582728" @mouseover="hovered = true" @mouseleave="hovered = false"">
+        <a href="https://wa.me/6285776582728" @mouseover="hovered = true" @mouseleave="hovered = false">
         <img class="w-12 h-12 md:w-14 md:h-14 drop-shadow-xl hover:scale-110 transition-transform" 
              src="{{asset ('img/icons/whatsapp.png')}}" 
              alt="whatsapp-image">

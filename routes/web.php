@@ -15,3 +15,5 @@ Route::controller(PageController::class)->group(function () {
 
     Route::post('/hubungi-kami', 'submitContactForm')->name('contact.submit');
 });
+// route check error page
+Route::get('/tes-error/{code}', fn (int $code) => abort($code));
