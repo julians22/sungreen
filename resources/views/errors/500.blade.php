@@ -29,10 +29,12 @@
       </div>
 
       <div class="flex flex-wrap items-center gap-gutter-md">
+        @if (request()->isMethod('get'))
         <button type="button" onclick="window.location.reload()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-btn bg-light-primary text-light-on-primary font-sans text-label-lg transition-colors duration-150 ease-out hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
           <span>Muat Ulang Halaman</span>
         </button>
+        @endif
 
         <a href="{{ route('home') }}" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-btn border border-light-primary bg-light-surface-container-lowest text-light-primary font-sans text-label-lg transition-colors duration-150 ease-out hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
